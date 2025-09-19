@@ -1,0 +1,39 @@
+.header{
+background-color: rgb(249, 240, 249);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  
+   
+}
+.header .logo{
+    
+    width: 100px;
+}
+.header .logo img{
+    width: 100%;
+    display: block;
+}
+.search{
+    position: relative;
+    
+    width: 100%;
+    max-width: 400px;
+}
+.header .search i{
+    position: absolute;
+    right: 60px;
+    top: 8px;
+}
+.search{
+    width: 50%;
+}
+.header .search input{
+    border: 1px solid #aaa;
+    padding: 7px 10px;
+       width: 100%;
+    max-width: 350px;
+    border-radius: 3px;
+    outline: none;
+       
+}

@@ -1,0 +1,37 @@
+
+
+.layout .navbar{
+
+   border-bottom: 1px solid #ccc;
+box-shadow: 5px 5px 8px #777;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.layout nav{
+    position: sticky;
+    top: 0;
+}
+.navbar button{
+   cursor: pointer;
+    background-color: #fff;
+    border: none;
+      display: flex;
+    flex-direction: row;
+     padding: 10px 14px;
+     color: rgb(190, 50, 0);
+    
+   
+
+}
+
+.navbar button:hover{
+    background-color: rgb(190,50,0)!important;
+    color: white!important;
+}
+
+.navbar span{
+    margin-right: 10px;
+}
